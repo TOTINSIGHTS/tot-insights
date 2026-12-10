@@ -2404,5 +2404,30 @@ window.TOT_PRIMARY_SOURCES = [
 "children"
 ],
 "url": "primary-sources/rf-education-policy/doc-195.html"
+},
+ {
+"id": "DOC-196",
+"short": "Military training in the school subject OBZR: weapons, drill and drones (Order 62, 2024)",
+"title": "Ministry of Education Order No. 62 of 1 February 2024: Federal Work Programme for \"Foundations of Security and Defence of the Motherland\", including the Military Training Module, for Grades 8 to 11",
+"desc": "Puts a military training module into the school subject OBZR from 1 September 2024: drill, the AK-74 and AK-12, RPK, RPG-7V, Dragunov rifle and hand grenades in grades 8 and 9, then all-arms combat, firing, trench digging and the combat use of quadcopter drones in grades 10 and 11.",
+"year": "2024",
+"undated": "",
+"territory": [
+"rf"
+],
+"issuer": [
+"fed"
+],
+"kind": "order",
+"english": "key",
+"ai": true,
+"themes": [
+"Education and Militarisation"
+],
+"questions": [
+"children",
+"military"
+],
+"url": "primary-sources/rf-education-policy/doc-196.html"
 }
 ];
