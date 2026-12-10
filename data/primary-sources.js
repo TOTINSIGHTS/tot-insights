@@ -2380,5 +2380,29 @@ window.TOT_PRIMARY_SOURCES = [
 "property"
 ],
 "url": "primary-sources/rf-security-law/doc-193.html"
+},
+ {
+"id": "DOC-195",
+"short": "School subject renamed \"Foundations of Security and Defence of the Motherland\" (Law 479-FZ)",
+"title": "Russian Federation: Federal Law No. 479-FZ of 4 August 2023 Amending the Law on Education (School Subject Renamed \"Foundations of Security and Defence of the Motherland\")",
+"desc": "Renames the school subject \"Foundations of Life Safety\" as \"Foundations of Security and Defence of the Motherland\" from 1 September 2024, and writes labour, volunteering and career guidance into the Law on Education. The law itself contains no military-training provisions.",
+"year": "2023",
+"undated": "",
+"territory": [
+"rf"
+],
+"issuer": [
+"fed"
+],
+"kind": "law",
+"english": "full",
+"ai": true,
+"themes": [
+"Education and Militarisation"
+],
+"questions": [
+"children"
+],
+"url": "primary-sources/rf-education-policy/doc-195.html"
 }
 ];
