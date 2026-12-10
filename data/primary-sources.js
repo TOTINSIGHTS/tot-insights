@@ -143,8 +143,8 @@ window.TOT_PRIMARY_SOURCES = [
  {
 "id": "DOC-113",
 "short": "Kherson treaty ratification (Law 375-FZ)",
-"title": "RF Federal Constitutional Law: Ratification of the Treaty on the Accession of Kherson Oblast (4 October 2022)",
-"desc": "Ratification law making the Kherson annexation enter the Russian legal order. Article 3 declares Kherson's borders to be the state border of the Russian Federation.",
+"title": "Russian Federation: Federal Law No. 375-FZ of 4 October 2022 Ratifying the Treaty on the Accession of Kherson Oblast",
+"desc": "The two-article federal law that ratified the Kherson annexation treaty of 30 September 2022; the admission itself and its transition rules are in Federal Constitutional Law No. 8-FKZ (DOC-155).",
 "year": "2022",
 "undated": "",
 "territory": [
@@ -154,7 +154,7 @@ window.TOT_PRIMARY_SOURCES = [
 "fed"
 ],
 "kind": "law",
-"english": "key",
+"english": "full",
 "ai": true,
 "themes": [
 "Governance",
@@ -1621,7 +1621,7 @@ window.TOT_PRIMARY_SOURCES = [
 },
  {
 "id": "DOC-183",
-"short": "Museum acts of occupied Ukraine, 2014 to 2026 (CURIA Lab, 180 acts)",
+"short": "Museum acts of occupied Ukraine, 2014 to 2026 (CURIA Lab, 178 acts in 180 files)",
 "title": "Official Acts on the Museums of Occupied Ukraine, 2014 to 2026 (compiled by CURIA Lab, University of Virginia)",
 "desc": "178 federal and occupation-authority acts that took Ukrainian state property, set up occupation culture ministries and brought the museums of Crimea, Donetsk, Luhansk, Zaporizhzhia and Kherson regions into Russia's Museum Fund. Searchable by title, number, issuer, topic and year.",
 "year": "2026",
