@@ -94,7 +94,7 @@ window.TOT_PRIMARY_SOURCES = [
 "id": "DOC-103",
 "short": "\"DPR\" constitution, 2020 text",
 "title": "Donetsk People's Republic: Constitution (Consolidated Text, March 2020)",
-"desc": "Constitutional foundation for the entire DPR legal order, adopted 2014 and revised through March 2020. Underpins every legislative act and executive decree in this collection.",
+"desc": "Consolidated 2020 text of the DPR constitution of 14 May 2014: Russian the sole state language, a single-chamber People's Council, and a Head who commands the armed forces and decrees martial law.",
 "year": "2020",
 "undated": "",
 "territory": [
@@ -118,8 +118,8 @@ window.TOT_PRIMARY_SOURCES = [
  {
 "id": "DOC-112",
 "short": "Kherson accession treaty",
-"title": "Treaty on the Accession of Kherson Oblast to the Russian Federation (30 September 2022)",
-"desc": "Annexation treaty purporting to incorporate Kherson Oblast into the Russian Federation. Not recognised by Ukraine, the UN General Assembly (143 to 5), the EU, or the US.",
+"title": "Treaty between the Russian Federation and Kherson Oblast on the Admission of Kherson Oblast to the Russian Federation (30 September 2022)",
+"desc": "Nine-article annexation treaty: admission from signature, Russian citizenship for residents unless they opt out within one month, transition period to 1 January 2026. Not recognised by Ukraine or the UN General Assembly (143 to 5).",
 "year": "2022",
 "undated": "",
 "territory": [
@@ -129,7 +129,7 @@ window.TOT_PRIMARY_SOURCES = [
 "fed"
 ],
 "kind": "law",
-"english": "key",
+"english": "full",
 "ai": true,
 "themes": [
 "Governance",
@@ -168,8 +168,8 @@ window.TOT_PRIMARY_SOURCES = [
  {
 "id": "DOC-114",
 "short": "Saldo appointed acting governor of Kherson (Decree 708)",
-"title": "RF Presidential Decree No. 708,  Appointment of Acting Governor of Kherson Oblast (4 October 2022)",
-"desc": "Decree appointing Vladimir Saldo as Acting Governor on the same day as the ratification law, integrating the occupation administration into the Russian federal executive hierarchy.",
+"title": "Russian Federation: Presidential Decree No. 708 of 4 October 2022 on the Acting Governor of Kherson Oblast",
+"desc": "Appoints Vladimir Saldo temporary acting Governor of Kherson Oblast until an elected governor takes office, under the admission law No. 8-FKZ (DOC-155), signed the same day as ratification law 375-FZ.",
 "year": "2022",
 "undated": "",
 "territory": [
@@ -192,10 +192,10 @@ window.TOT_PRIMARY_SOURCES = [
 },
  {
 "id": "DOC-115",
-"short": "Structure of the Zaporizhzhia occupation government",
-"title": "Zaporizhzhia Oblast (Occupied): Government Composition Amendment (2024)",
-"desc": "Government composition document showing the occupation administration restructured to mirror a standard Russian federal subject, operating from Melitopol while Zaporizhzhia city remains under Ukrainian control.",
-"year": "2024",
+"short": "Posts in the Zaporizhzhia occupation government (Decree 334-u, 2026)",
+"title": "Zaporizhzhia Oblast (Occupied): Governor's Decree No. 334-u of 28 April 2026 Amending the Composition of the Regional Government",
+"desc": "Sets the occupation government at 24 members and lists their posts (names withheld): deputy governors and ministers from regional security to youth policy, with no minister of education.",
+"year": "2026",
 "undated": "",
 "territory": [
 "zap"
@@ -203,8 +203,8 @@ window.TOT_PRIMARY_SOURCES = [
 "issuer": [
 "occ"
 ],
-"kind": "record",
-"english": "key",
+"kind": "decree",
+"english": "full",
 "ai": true,
 "themes": [
 "Governance",
@@ -218,8 +218,8 @@ window.TOT_PRIMARY_SOURCES = [
  {
 "id": "DOC-123",
 "short": "Mariupol \"self-government\" bodies (Decrees 1162 to 1166)",
-"title": "Territorial Public Self-Government (TOS) Bodies in Mariupol (Decrees Nos. 1162–1166)",
-"desc": "Five decrees (18 June 2026) rolling out Russian-style \"territorial public self-government\" bodies across Mariupol districts, approving territory boundaries and registering a charter.",
+"title": "Territorial Public Self-Government (TOS) in Mariupol: Planned Boundaries and a Registered Charter (Decrees Nos. 1162 to 1166)",
+"desc": "Five decrees (18 June 2026): four approve the boundaries of territories where TOS neighbourhood self-government is planned, one registers the charter of TOS Magnolia.",
 "year": "2026",
 "undated": "",
 "territory": [
@@ -270,7 +270,7 @@ window.TOT_PRIMARY_SOURCES = [
 "id": "DOC-126",
 "short": "Municipal servants' conduct commission, Mariupol (Decree 1177)",
 "title": "Municipal-Servants' Conduct and Conflict-of-Interest Commission (Decree No. 1177)",
-"desc": "Approves the regulation and membership of the commission on municipal servants' official conduct and conflicts of interest, modelled on the Russian federal template.",
+"desc": "Re-approves, after personnel changes, the regulation and membership of the commission on municipal servants' official conduct and conflicts of interest, repealing the February 2026 version.",
 "year": "2026",
 "undated": "",
 "territory": [
@@ -383,7 +383,7 @@ window.TOT_PRIMARY_SOURCES = [
 "muni"
 ],
 "kind": "decree",
-"english": "full",
+"english": "key",
 "ai": true,
 "themes": [
 "Economics",
@@ -399,7 +399,7 @@ window.TOT_PRIMARY_SOURCES = [
 "id": "DOC-097",
 "short": "Wage-arrears subsidy for Mariupolzhilkompleks",
 "title": "Subsidy Amendment: MUP Mariupolzhilkompleks Wage Arrears, January–February 2026",
-"desc": "Decree amending a subsidy scheme to cover wage debt owed to employees of the municipal housing utility enterprise MUP \"Mariupolzhilkompleks\" for January–February 2026.",
+"desc": "Wording and supervision amendments to Decree No. 677 of 31 March 2026, which set up a city-budget subsidy to repay January to February 2026 wage arrears at MUP \"Mariupolzhilkompleks\".",
 "year": "2026",
 "undated": "",
 "territory": [
@@ -409,7 +409,7 @@ window.TOT_PRIMARY_SOURCES = [
 "muni"
 ],
 "kind": "decree",
-"english": "full",
+"english": "key",
 "ai": true,
 "themes": [
 "Economics",
@@ -435,7 +435,7 @@ window.TOT_PRIMARY_SOURCES = [
 "muni"
 ],
 "kind": "decree",
-"english": "full",
+"english": "key",
 "ai": true,
 "themes": [
 "Economics",
@@ -461,7 +461,7 @@ window.TOT_PRIMARY_SOURCES = [
 "muni"
 ],
 "kind": "record",
-"english": "full",
+"english": "key",
 "ai": true,
 "themes": [
 "Economics",
@@ -501,7 +501,7 @@ window.TOT_PRIMARY_SOURCES = [
 "id": "DOC-129",
 "short": "Small business programme 2026 to 2028, Mariupol (Decree 1180)",
 "title": "Small and Medium Enterprise Development Programme 2026–2028 (Decree No. 1180)",
-"desc": "Approves the SME programme: 10,744 SMEs as of Jan 2026 (up 21%, attributed partly to the \"free economic zone\"), targeting 8,865 registered SMEs by 2028.",
+"desc": "Approves the SME programme: 10,744 SMEs and self-employed persons as of Jan 2026 (up 21%, attributed partly to the \"free economic zone\"), and a target of 8,865 SMEs, excluding the self-employed, by 2028.",
 "year": "2026",
 "undated": "",
 "territory": [
@@ -535,7 +535,7 @@ window.TOT_PRIMARY_SOURCES = [
 "muni"
 ],
 "kind": "decree",
-"english": "full",
+"english": "key",
 "ai": true,
 "themes": [
 "Economics",
@@ -806,9 +806,9 @@ window.TOT_PRIMARY_SOURCES = [
 },
  {
 "id": "DOC-132",
-"short": "Rosgvardia guards at a kindergarten, Telmanovsky district",
+"short": "Rosgvardia enterprise services security equipment at a kindergarten, Telmanovsky district",
 "title": "Russian National Guard (Rosgvardia) Security Services at a Kindergarten, Telmanovsky District",
-"desc": "A redacted contract addendum showing the Russian National Guard (Rosgvardia) contracted to service the security systems of the \"Katyusha\" kindergarten in occupied Telmanovsky district.",
+"desc": "A redacted 2026 contract addendum: Rosgvardia's \"Okhrana\" enterprise maintains the technical security equipment of the \"Katyusha\" kindergarten in occupied Telmanovsky district.",
 "year": "2026",
 "undated": "",
 "territory": [
@@ -933,7 +933,7 @@ window.TOT_PRIMARY_SOURCES = [
 "id": "DOC-099",
 "short": "Mariupol education programme 2026 to 2028",
 "title": "\"Development of Education in Mariupol\" Municipal Programme, 2026–2028",
-"desc": "Full text of the occupation administration's three-year education programme. Total budget RUB 8.76 billion. Objectives explicitly include \"patriotic upbringing\" and \"formation of traditional Russian spiritual-moral values.\"",
+"desc": "The occupation administration's three-year education programme (decree, passport and main sections translated). Total budget RUB 8.76 billion. Its goal includes raising \"a patriotic and socially responsible younger generation\"; its priorities include \"traditional Russian spiritual and moral values\".",
 "year": "2026",
 "undated": "",
 "territory": [
@@ -943,7 +943,7 @@ window.TOT_PRIMARY_SOURCES = [
 "muni"
 ],
 "kind": "decree",
-"english": "full",
+"english": "key",
 "ai": true,
 "themes": [
 "Education and Militarisation",
@@ -958,8 +958,8 @@ window.TOT_PRIMARY_SOURCES = [
  {
 "id": "DOC-104",
 "short": "\"DPR\" education law",
-"title": "Donetsk People's Republic: Law on Education (Consolidated Text, December 2021)",
-"desc": "DPR education law modelled on Russian Federal Law No. 273-FZ, replacing the Ukrainian curriculum with Russian federal standards and mandating Russian-language instruction.",
+"title": "Donetsk People's Republic: Law No. 55-INs on Education (Consolidated Text, December 2021)",
+"desc": "DPR education law of 2015, as amended to 2021: teaching in the DPR state language (Russian), DPR state standards, and patriotic upbringing honouring the 'defenders of the DPR'.",
 "year": "2021",
 "undated": "",
 "territory": [
@@ -983,8 +983,8 @@ window.TOT_PRIMARY_SOURCES = [
  {
 "id": "DOC-105",
 "short": "\"DPR\" law on military duty",
-"title": "Donetsk People's Republic: Law on Military Duty and Military Service (Law No. 08-INs, Consolidated March 2020)",
-"desc": "Foundational DPR conscription statute defining who must serve, grounds for exemption (Article 23, amended by DOC-107), and obligations during mobilisation. Direct statutory basis for DOC-108.",
+"title": "Donetsk People's Republic: Law No. 08-INs on Military Duty and Military Service (Consolidated Text, March 2020)",
+"desc": "DPR conscription statute: men aged 18 to 27 called up twice a year for 12 months; exemptions (Article 22) and deferrals (Article 23, amended by DOC-107); military training for male pupils in schools.",
 "year": "2020",
 "undated": "",
 "territory": [
@@ -1009,8 +1009,8 @@ window.TOT_PRIMARY_SOURCES = [
  {
 "id": "DOC-106",
 "short": "\"DPR\" law on mobilisation",
-"title": "Donetsk People's Republic: Law on Mobilisation Preparation and Mobilisation (Law No. 10-INs, 22 September 2021)",
-"desc": "Governs the full cycle of DPR mobilisation planning. Adopted five months before the general mobilisation decree; the direct statutory basis for Decree No. 29 (DOC-108).",
+"title": "Donetsk People's Republic: Law No. 10-INs of 17 February 2015 on Mobilisation Preparation and Mobilisation (Consolidated Text, September 2021)",
+"desc": "2015 DPR mobilisation law (text of September 2021): the Head declares mobilisation subject to People's Council approval; reservists called up; registered men barred from leaving home without permission.",
 "year": "2021",
 "undated": "",
 "territory": [
@@ -1061,8 +1061,8 @@ window.TOT_PRIMARY_SOURCES = [
  {
 "id": "DOC-108",
 "short": "\"DPR\" general mobilisation, February 2022 (Decree 29)",
-"title": "Decree of the Head of the DPR No. 29,  On the Conduct of General Mobilisation (19 February 2022)",
-"desc": "Signed by Denis Pushilin five days before Russia's full-scale invasion, declaring general mobilisation and ordering all conscription-age men to report to military commissariats.",
+"title": "Donetsk People's Republic: Decree of the Head No. 29 of 19 February 2022 on the Conduct of General Mobilisation",
+"desc": "Signed by Denis Pushilin five days before Russia's full-scale invasion: declares general mobilisation and orders the call-up of reservists in volumes set by mobilisation plans.",
 "year": "2022",
 "undated": "",
 "territory": [
@@ -1086,9 +1086,9 @@ window.TOT_PRIMARY_SOURCES = [
 },
  {
 "id": "DOC-116",
-"short": "Zaporizhzhia occupation education ministry regulations",
-"title": "Zaporizhzhia Oblast (Occupied): Regulations on the Organisation and Activity of the Ministry of Education",
-"desc": "Regulations establishing the ZO Ministry of Education under the Russian federal framework: the institutional and legal basis for replacing Ukrainian-language schooling with Russian federal curriculum standards.",
+"short": "Zaporizhzhia occupation education ministry regulations (Decree 1079-u, 2025)",
+"title": "Zaporizhzhia Oblast (Occupied): Regulations on the Ministry of Education and Science (Governor's Decree No. 1079-u, 23 December 2025)",
+"desc": "Restates the ministry's mandate: delegated federal supervision, licensing and accreditation, federal-list textbooks and exams, mobilisation preparation, and support for the \"Movement of the First\" and the Russian Military-Historical Society.",
 "year": "2025",
 "undated": "",
 "territory": [
@@ -1137,9 +1137,9 @@ window.TOT_PRIMARY_SOURCES = [
 },
  {
 "id": "DOC-118",
-"short": "\"LPR\" travel ban on men of call-up age",
-"title": "Luhansk People's Republic: Decree on Restrictions on Departure of Citizens Subject to Military Duty During General Mobilisation",
-"desc": "Travel ban preventing conscription-age men from leaving LPR-controlled territory without military commissariat permission. The enforcement corollary of the February 2022 general mobilisation declaration.",
+"short": "\"LPR\" exemption from exit ban for displaced men (Decree UG-176/22)",
+"title": "Luhansk People's Republic: Decree No. UG-176/22 of 18 March 2022 on Certain Questions of Departure from the LPR during General Mobilisation",
+"desc": "Exempts displaced residents of areas \"previously occupied by Ukraine\" from the ban on men aged 18 to 55 leaving the LPR imposed with the February 2022 mobilisation.",
 "year": "2022",
 "undated": "",
 "territory": [
@@ -1149,7 +1149,7 @@ window.TOT_PRIMARY_SOURCES = [
 "occ"
 ],
 "kind": "decree",
-"english": "key",
+"english": "full",
 "ai": true,
 "themes": [
 "Education and Militarisation",
@@ -1163,9 +1163,9 @@ window.TOT_PRIMARY_SOURCES = [
 },
  {
 "id": "DOC-119",
-"short": "Defenders of the Fatherland Foundation extended to occupied regions",
-"title": "Presidential Instructions: Expansion of the Defenders of the Fatherland Foundation to Occupied Ukrainian Oblasts (2025)",
-"desc": "Kremlin instructions extending the veterans' welfare and ideological foundation to the four occupied oblasts, running patriotic school programmes and normalising military service across occupied territory.",
+"short": "Putin instructions Pr-480: conscription exemption for DPR/LPR fighters",
+"title": "Russian Federation: Presidential Instructions Pr-480 following the Meeting with the Defenders of the Fatherland Foundation (8 March 2025)",
+"desc": "Seven instructions on support for war participants and families; point 2(b) exempts from conscription men who fought six months or more in DPR and LPR formations since 2014.",
 "year": "2025",
 "undated": "",
 "territory": [
@@ -1175,7 +1175,7 @@ window.TOT_PRIMARY_SOURCES = [
 "fed"
 ],
 "kind": "order",
-"english": "key",
+"english": "full",
 "ai": true,
 "themes": [
 "Education and Militarisation",
@@ -1189,9 +1189,9 @@ window.TOT_PRIMARY_SOURCES = [
 },
  {
 "id": "DOC-120",
-"short": "Luhansk spring 2025 call-up (Decree UG-341/25)",
-"title": "Luhansk Oblast (Occupied): Conscription Decree No. UG-341/25,  Spring 2025 Call-Up (28 March 2025)",
-"desc": "Spring 2025 call-up targeting citizens born 1995 to 2007. The youngest cohort (born 2007, aged 17–18) are the first generation schooled entirely under the Russian occupation curriculum.",
+"short": "Luhansk 2025 call-up into the Russian army (Decree UG-341/25)",
+"title": "Luhansk People's Republic: Decree No. UG-341/25 of 28 March 2025 on the Call-Up of Citizens Born 1995 to 2007 into the Russian Armed Forces (April to July 2025)",
+"desc": "Organises the April to July 2025 call-up of Russian citizens born 1995 to 2007 in occupied Luhansk into the Russian Armed Forces; police to locate and bring in evaders.",
 "year": "2025",
 "undated": "",
 "territory": [
@@ -1201,7 +1201,7 @@ window.TOT_PRIMARY_SOURCES = [
 "occ"
 ],
 "kind": "decree",
-"english": "key",
+"english": "full",
 "ai": true,
 "themes": [
 "Education and Militarisation",
@@ -1215,9 +1215,9 @@ window.TOT_PRIMARY_SOURCES = [
 },
  {
 "id": "DOC-121",
-"short": "Military training in schools (Law 423-FZ)",
-"title": "RF Federal Law No. 423-FZ,  Mandatory Military Training in Schools (4 August 2023)",
-"desc": "Introduces Foundations of Security and Defence of the Motherland (weapons handling, drone operation, combat first aid) as a mandatory school subject from September 2024. Applies in occupied territories via formal annexation.",
+"short": "Tobacco and nicotine fines (Federal Law 423-FZ)",
+"title": "Russian Federation: Federal Law No. 423-FZ of 4 August 2023 Amending the Code of Administrative Offences (Tobacco and Nicotine Products)",
+"desc": "Sets fines for unlicensed production and circulation of tobacco and nicotine products from 1 April 2024. Earlier listed here, wrongly, as the law on military training in schools.",
 "year": "2023",
 "undated": "",
 "territory": [
@@ -1227,16 +1227,12 @@ window.TOT_PRIMARY_SOURCES = [
 "fed"
 ],
 "kind": "law",
-"english": "key",
+"english": "full",
 "ai": true,
 "themes": [
-"Education and Militarisation",
 "Governance"
 ],
-"questions": [
-"children",
-"military"
-],
+"questions": [],
 "url": "primary-sources/mobilisation-martial-law/doc-121.html"
 },
  {
@@ -1656,7 +1652,7 @@ window.TOT_PRIMARY_SOURCES = [
 "id": "DOC-184",
 "short": "Nationalities policy strategy to 2036 (Decree 858)",
 "title": "State National Policy Strategy of the Russian Federation to 2036 (Presidential Decree No. 858, 25 November 2025)",
-"desc": "Russia's master doctrine on ethnic, linguistic and religious policy, in force 1 January 2026. Makes counter-extremism a headline priority and ties it directly to the four occupied Ukrainian regions, imposing Russian, \"countering falsification of history,\" and setting a target of 2.56 million occupied-region residents in all-Russian events by 2036.",
+"desc": "Russia's planning document on ethnic, linguistic and religious policy, in force 1 January 2026. Names counter-extremism a priority, requires \"additional measures\" in the four occupied Ukrainian regions (Russian as state language, countering \"attempts to falsify history\"), and targets 2.56 million participants from those regions in all-Russian events by 2036.",
 "year": "2025",
 "undated": "",
 "territory": [
@@ -1729,9 +1725,9 @@ window.TOT_PRIMARY_SOURCES = [
 },
  {
 "id": "DOC-109",
-"short": "Simplified citizenship for Kherson and Zaporizhzhia (Decree 304)",
-"title": "RF Presidential Decree No. 304 (25 May 2022),  Simplified Citizenship Extended to Kherson and Occupied Zaporizhzhia",
-"desc": "Step 5 of 10 in the passportisation sequence: simplified citizenship extended to Kherson and Zaporizhzhia residents three months after military seizure and five months before formal annexation.",
+"short": "Simplified citizenship extended to Kherson and Zaporizhzhia (Decree 304)",
+"title": "RF Presidential Decree No. 304 (25 May 2022): Simplified Citizenship of Decree No. 183 Extended to Zaporizhzhia and Kherson Oblasts",
+"desc": "Inserts \"Zaporizhzhia Oblast of Ukraine or Kherson Oblast of Ukraine\" into Decree No. 183 of 2019, opening simplified Russian citizenship to their residents four months before the annexation treaties.",
 "year": "2022",
 "undated": "",
 "territory": [
@@ -1742,7 +1738,7 @@ window.TOT_PRIMARY_SOURCES = [
 "fed"
 ],
 "kind": "decree",
-"english": "key",
+"english": "full",
 "ai": true,
 "themes": [
 "Identity, Culture and Religion",
@@ -1755,11 +1751,11 @@ window.TOT_PRIMARY_SOURCES = [
 },
  {
 "id": "DOC-110",
-"short": "Simplified citizenship procedure (reference)",
-"title": "RF Regulatory Reference: Admission to Citizenship in Simplified Procedure for Foreign Nationals and Stateless Persons",
-"desc": "Procedural framework through which passportisation applications were processed, including the three-month processing timeline and biometric data requirements for applicants from occupied territories.",
+"short": "Crimean MVD notice on the 2019 simplified-citizenship decrees",
+"title": "MVD for the \"Republic of Crimea\": Information Notice on Simplified Russian Citizenship under Presidential Decrees No. 183 and No. 187 (April 2019)",
+"desc": "Undated notice explaining who could apply under the April 2019 decrees (\"DPR\"/\"LPR\" passport holders; people who left Crimea before 18 March 2014; parts of Donbas in April 2014; others) and which documents to submit.",
 "year": "",
-"undated": "Reference",
+"undated": "Undated",
 "territory": [
 "rf"
 ],
@@ -1767,7 +1763,7 @@ window.TOT_PRIMARY_SOURCES = [
 "fed"
 ],
 "kind": "record",
-"english": "key",
+"english": "full",
 "ai": true,
 "themes": [
 "Identity, Culture and Religion",
@@ -1780,19 +1776,19 @@ window.TOT_PRIMARY_SOURCES = [
 },
  {
 "id": "DOC-111",
-"short": "Citizenship for Transnistria residents, the earlier model",
-"title": "RF Regulatory Reference: Admission to Citizenship for Residents of Transnistria (Transnistrian Moldovan Republic)",
-"desc": "Russia's Transnistrian passportisation model (operational since the early 2000s): the earliest instance of the policy, used here as a comparator for the Ukraine passportisation sequence.",
-"year": "",
-"undated": "Reference",
+"short": "Russian citizenship for Transnistria residents (Decree 330, 2026)",
+"title": "RF Presidential Decree No. 330 (15 May 2026): Admission of Residents of Pridnestrovie (Transnistria) to Russian Citizenship",
+"desc": "Lets adult residents of Transnistria apply at Russian consulates without standard naturalisation requirements, accepts documents from the authorities \"actually operating\" there, and lets institution heads apply for orphans in their care.",
+"year": "2026",
+"undated": "",
 "territory": [
 "rf"
 ],
 "issuer": [
 "fed"
 ],
-"kind": "record",
-"english": "key",
+"kind": "decree",
+"english": "full",
 "ai": true,
 "themes": [
 "Identity, Culture and Religion",
@@ -1807,7 +1803,7 @@ window.TOT_PRIMARY_SOURCES = [
 "id": "DOC-131",
 "short": "Mariupol street-naming commission (Decree 821)",
 "title": "Commission on Naming and Renaming Streets and Planning Elements (Decree No. 821)",
-"desc": "Amends (22 April 2026) the commission that assigns and changes the names of Mariupol's streets and planning-structure elements, the administrative machinery of toponymic control.",
+"desc": "Restates (22 April 2026) the membership of the commission that assigns and changes the names of Mariupol's streets and planning-structure elements, and repeals an amendment of 10 April 2026.",
 "year": "2026",
 "undated": "",
 "territory": [
@@ -1817,7 +1813,7 @@ window.TOT_PRIMARY_SOURCES = [
 "muni"
 ],
 "kind": "decree",
-"english": "key",
+"english": "full",
 "ai": true,
 "themes": [
 "Identity, Culture and Religion",
@@ -2037,8 +2033,8 @@ window.TOT_PRIMARY_SOURCES = [
  {
 "id": "DOC-102",
 "short": "War-damaged housing repair programme, Mariupol",
-"title": "Housing Repair Programme Amendment: War-Damaged Residential Properties, Mariupol",
-"desc": "Decree amending a co-financed programme for capital repair of 21 apartments damaged in what the occupation administration terms \"military actions,\" requiring residents to co-finance their own war damage repairs.",
+"title": "Housing Repair Programme Amendment: War-Damaged Residential Properties, Mariupol (Decree No. 770, 15 April 2026)",
+"desc": "Decree No. 770 restates the list of 21 Mariupol flats whose war-damage repair the city budget co-finances, and the bank details for residents' own contributions.",
 "year": "2026",
 "undated": "",
 "territory": [
@@ -2115,7 +2111,7 @@ window.TOT_PRIMARY_SOURCES = [
 "id": "DOC-186",
 "short": "Criminal Code art. 275.1: confidential cooperation with a foreign state",
 "title": "Russian Criminal Code Article 275.1,  Confidential Cooperation with a Foreign State or Organisation",
-"desc": "The catch-all (added July 2022). Criminalises merely \"establishing and maintaining\" a confidential relationship with a foreign state or organisation to assist activity against Russian security, no transfer of secrets required. Reaches both Russian citizens and non-citizens, closing the gaps left by Articles 275, 276 and 276.1. 3–8 years.",
+"desc": "Added July 2022 (Federal Law 260-FZ). Criminalises establishing and maintaining a confidential relationship with a representative of a foreign state or organisation to assist activity against Russian security, with no transfer of information required. Applied to Russian citizens only until Federal Law 510-FZ (December 2024) extended it to foreign citizens and stateless persons in Russia. Applies where Articles 275, 276 and 276.1 do not. 3 to 8 years.",
 "year": "",
 "undated": "In force",
 "territory": [
@@ -2193,7 +2189,7 @@ window.TOT_PRIMARY_SOURCES = [
 "id": "DOC-189",
 "short": "Criminal Code art. 280.4: calls against state security",
 "title": "Russian Criminal Code Article 280.4,  Public Calls to Activity Directed Against State Security",
-"desc": "A speech offence (introduced 2023). Criminalises public calls against Russian security or to obstruct the authorities, reaching pro-Ukrainian statements, calls for liberation and encouragement of resistance, especially online. Sits above the administrative discrediting charge as the criminal escalation. Fine or 2–4 years, up to 6–7 for organised forms.",
+"desc": "A speech offence, introduced by Federal Law 260-FZ of 14 July 2022. Criminalises public calls to activity against Russian security or to obstruct the authorities' security powers, where the conduct does not fall under the articles on calls to terrorism, extremism or separatism, discrediting the armed forces (Art. 280.3), calls for sanctions or calls to a war of aggression. Fine or 2 to 4 years; 3 to 6 years for aggravated forms, including use of the internet; 5 to 7 years for an organised group.",
 "year": "",
 "undated": "In force",
 "territory": [
@@ -2219,7 +2215,7 @@ window.TOT_PRIMARY_SOURCES = [
 "id": "DOC-190",
 "short": "Administrative Code art. 20.3: banned symbols",
 "title": "Russian Code of Administrative Offences Article 20.3,  Public Display of Banned Symbols",
-"desc": "The everyday tool for policing Ukrainian identity. Penalises display of \"banned\" symbols; the phrase \"or other symbols whose display is banned by federal law\" sweeps in the Azov, UPA and Right Sector emblems, and in practice the Ukrainian trident and flag. Fine with confiscation or up to 15 days' arrest; routinely stacked with CoAP 20.3.3.",
+"desc": "Penalises propaganda or public display of Nazi symbols, symbols of extremist organisations and other symbols whose display federal law prohibits. Citizens: fine of 1,000 to 2,000 roubles, up to 15 days' arrest or up to 100 hours' compulsory work, each with confiscation; since November 2026 foreign citizens and stateless persons face expulsion. The article names no specific symbol.",
 "year": "",
 "undated": "In force",
 "territory": [
@@ -2245,7 +2241,7 @@ window.TOT_PRIMARY_SOURCES = [
 "id": "DOC-191",
 "short": "Administrative Code art. 20.3.3: \"discrediting\" the army",
 "title": "Russian Code of Administrative Offences Article 20.3.3,  Discrediting the Use of the Russian Armed Forces",
-"desc": "The workhorse administrative charge for dissent (introduced March 2022). Captures any public criticism of the war, support for Ukraine or objection to mobilisation. A first offence is administrative; a repeat within a year escalates to Criminal Code Art. 280.3. Court practice already runs in occupied Crimea.",
+"desc": "Introduced March 2022 (Federal Law 31-FZ). Fines citizens 30,000 to 50,000 roubles (50,000 to 100,000 for aggravated forms) for public actions 'discrediting' the use of the armed forces, state bodies acting abroad or volunteer formations; since November 2026 foreign citizens and stateless persons also face expulsion. A repeat within a year of an administrative penalty is a crime under Criminal Code Art. 280.3.",
 "year": "",
 "undated": "In force",
 "territory": [

@@ -2,6 +2,9 @@
 
 *All outputs, databases, primary sources, and media items published on the platform.*
 
+
+> **Corrections, 10 December 2026.** An audit checked 43 primary-source pages published between May and July 2026 against the Russian text of the documents they embed. Entries below for DOC-095 to DOC-099, DOC-102 to DOC-106, DOC-108 to DOC-116, DOC-118 to DOC-121, DOC-123, DOC-126, DOC-129 to DOC-133 (DOC-184), DOC-185, DOC-186, DOC-189 to DOC-191 and DOC-E2 predate those corrections and may repeat errors since fixed on the pages (invented or misnumbered provisions, wrong dates, and in several cases a different document from the one embedded: DOC-110, 111, 115, 116, 118, 119 and 121). The pages and `data/documents.js` are authoritative. Audit reports: hub `02_FORTHCOMING/_in-progress/primary-source-audit-2026-12/`.
+
 ---
 
 ## 1. Databases
